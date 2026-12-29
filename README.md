@@ -25,8 +25,6 @@
   - [Sous Linux ou macOS](#sous-linux-ou-macos)
 - [Utilisation](#utilisation)
 - [Audit manuel et évaluation](#audit-manuel-et-évaluation)
-- [Limites connues](#limites-connues)
-- [Pistes d'amélioration](#pistes-damélioration)
 
 ## Présentation
 
@@ -242,26 +240,3 @@ Cet audit a permis notamment de corriger :
 Les corrections de vérité terrain utilisées pour l'évaluation ne sont pas
 exportées dans le fichier CSV. L'unique jeu de données distribué reste
 `papers_dataset.csv`.
-
-## Limites connues
-
-- Les résultats dépendent fortement de la qualité du texte extrait par PyPDF2.
-- Les expressions régulières ne sont pas robustes à toutes les mises en page.
-- Les métadonnées PDF intégrées peuvent être absentes ou incorrectes.
-- Les PDF scannés ou composés uniquement d'images nécessitent une OCR.
-- Les PDF chiffrés peuvent empêcher toute lecture.
-- Une revue humaine reste nécessaire pour les données utilisées dans une
-  analyse scientifique.
-
-## Pistes d'amélioration
-
-Les étapes suivantes permettraient d'améliorer la robustesse du projet :
-
-- OCR avec Tesseract pour les PDF scannés ;
-- normalisation linguistique et détection des sections avec spaCy ;
-- extraction structurée avec des modèles NLP ou des LLM ;
-- validation de la structure des DOI, emails et années ;
-- tests unitaires sur des échantillons représentatifs ;
-- stockage sous plusieurs formats, comme JSON ou JSONL ;
-- séparation complète entre les fonctions Python réutilisables et le notebook ;
-- comparaison automatisée avec des annotations de référence."
