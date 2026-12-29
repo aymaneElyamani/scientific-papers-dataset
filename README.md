@@ -10,6 +10,24 @@
 
 </div>
 
+## Plan du README
+
+- [Présentation](#présentation)
+- [Structure du dépôt](#structure-du-dépôt)
+- [Dataset généré](#dataset-généré)
+- [Pipeline d'extraction](#pipeline-dextraction)
+  - [Inventaire](#inventaire)
+  - [Lecture des PDF](#lecture-des-pdf)
+  - [Détection de l'éditeur](#détection-de-léditeur)
+  - [Extraction des métadonnées](#extraction-des-métadonnées)
+- [Installation](#installation)
+  - [Sous Windows — PowerShell](#sous-windows--powershell)
+  - [Sous Linux ou macOS](#sous-linux-ou-macos)
+- [Utilisation](#utilisation)
+- [Audit manuel et évaluation](#audit-manuel-et-évaluation)
+- [Limites connues](#limites-connues)
+- [Pistes d'amélioration](#pistes-damélioration)
+
 ## Présentation
 
 Ce projet transforme un corpus d'articles scientifiques au format PDF en un
